@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"content="width=device-width, initial-scale=1.0">
+        <title>Electronics</title>
+        <link rel="stylesheet" href="style.css">
+    </head>  
+    <body>
+        <canvas id="bg"></canvas>
+        <div class="container">
+    
+            <!-- Menu latéral -->
+             <nav class="header border-box">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="music.html">Music</a></li>
+                    <li><a href="videoediting.html">Video Editing</a></li>
+                    <li><a href="coding.html">Coding</a></li>
+                    <li><a href="3dcreations.html">3D Creations</a></li>
+                    <li><a href="woodworking.html">Woodworking</a></li>
+                    <li><a href="electronics.html">Electronics</a></li>
+                </ul>
+             </nav>
+
+             <!-- Contenu principal -->
+              <main class="content">
+                <div class="banner-box">
+                <div class="border-box">
+                <img src="Electronics 21-9.jpg" class="page-banner">
+                </div>
+                </div>
+                <h1>Electronics</h1>
+                <p><br></p>
+                <p><br></p>
+                <p><br></p>
+                <ul class="creations-list">
+
+                    <li>
+                        <div class="border-box zoomable">
+                        <img src="Electronics Project 3.jpg" alt="Création 1" class="render-image">
+                        </div>
+                        <h3>2026: Stratocaster wiring with 3 single coils, 1 pot, 5-way Fender selector and jack. </h3>
+                    </li>
+
+                    <li>
+                        <div class="border-box zoomable">
+                        <img src="Electronics Project 1.jpg" alt="Création 1" class="render-image">
+                        </div>
+                        <h3>2022: Blower switch mod on a Jackson guitar</h3>
+                    </li>
+
+                    <li>
+                        <div class="border-box zoomable">
+                        <img src="Electronics Project 2.jpg" alt="Création 2" class="render-image">
+                        </div>
+                        <h3>2022: Killswitch and 3 way switch addition on a Jay Turser guitar</h3>
+                    </li>
+                </ul>
+              </main>
+        </div>
+
+        <!-- fond animé -->
+         <script src="fond.js"></script>
+<script>
+document.querySelectorAll('.zoomable').forEach(img => {
+    img.addEventListener('click', () => img.classList.toggle('zoomed'));
+});
+</script>
+    </body>
+</html>
